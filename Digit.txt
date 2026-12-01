@@ -165,7 +165,7 @@ Vorlesung 1 | Tag 6
 
     DECODE Dekodierer
 
-        DECODEn = B^n → B^{2n}
+        DECODEn = B^n → B^{2^n}
 
             vereinfacht is es halt einfach alle minterme 
             relativ effizient paralle schaltungen
@@ -177,6 +177,14 @@ Vorlesung 1 | Tag 6
                 0  1      0  1  0  0
                 1  0      0  0  1  0
                 1  1      0  0  0  1
+
+
+    BubblePushing
+        CMOS are most efficient with more in line nmos than parallel pmos (cause pmos are less efficient in line)
+        
+        Involution + Demorgan
+
+        SAY you got A B NAND Y via bubblepushing you'd get notA notB Or Y
 
 
 # SYSTEM VERILOG

@@ -1,7 +1,7 @@
 
 
 
-# Vorlesung 1 - Logik | Tag 1 - 6
+# Vorlesung 1  - Logik | Tag 1 - 6
 
     # Mengen
         ℕ = {0,1,2,...} für unseren prof.
@@ -54,7 +54,7 @@
                     wird die Bedingung für x ∈ G immer erfüllt somit ist jedes Element in G
                     in der Schnittmenge ∩_( M ∈ F ) M für F = ∅ vorhanden.
 
-# Vorlesung 2 + 3 + 4 - Relationen - Tag 8 + 9
+# Vorlesung 2  + 3 + 4 - Relationen - Tag 8 + 9
 
     # Relationen R ⊆ N x M
         Definition: Eine Relationzwischen Mengen M und N ist eine Menge R ⊆ N x M.
@@ -254,134 +254,178 @@
 
         Die Einschränkung von f : X → Y auf A ⊆ X ist die Abbildung f|A : A → f(A), x ↦ f(x).
 
-# Vorlesung 5 - Zahlen
 
-    succ: ℕ → ℕ, n ↦ (n ∪ {n})
+Zahlenbereiche
 
-    Satz 2.5. Jedes n ∈ N \ {0} ist Nachfolger einer anderen Zahl, es existiert also m ∈ N mit succ(m) = n. 
+    # Vorlesung 5  - Zahlen
 
-    Das Tupel (N,n_0,succ) erfüllt die Peano-Axiome, wenn:
+        succ: ℕ → ℕ, n ↦ (n ∪ {n})
 
-        P1. n_0 ∈ N (existenz der null)
+        Satz 2.5. Jedes n ∈ N \ {0} ist Nachfolger einer anderen Zahl, es existiert also m ∈ N mit succ(m) = n. 
 
-        P2. succ: N → N ist eine Abbildung (Jede Zahl hat einen Nachfolger)
+        Das Tupel (N,n_0,succ) erfüllt die Peano-Axiome, wenn:
 
-        P3. ∀n ∈ N: succ(n) ≠ n_0
+            P1. n_0 ∈ N (existenz der null)
 
-        P4. succ ist injektiv.
+            P2. succ: N → N ist eine Abbildung (Jede Zahl hat einen Nachfolger)
 
-        P5. ∀M ⊆ N: (n_0 ∈ M ∧ succ(M) ⊆ M ) ⇒ M = N. 
+            P3. ∀n ∈ N: succ(n) ≠ n_0
 
-    Die Menge der natürlichen Zahlen (von Neumann) ist ℕ := {∅,{∅},{∅,{∅}},{∅,{∅},{∅,{∅}}},...}
-    Dabei ist jedes Element die Menge der vorherigen Elemente.
+            P4. succ ist injektiv.
 
-    0 :=                 ∅,
-    1 := {0} =          {∅},
-    2 := {0,1} =        {∅, {∅}}
-    3 := {0,1,2} =      {∅, {∅}, {∅,{∅}}}
-    4 := {0,1,2,3} =    {∅, {∅}, {∅{∅}}, {∅,{∅},{∅,{∅}}}}
-    5 := {0,1,2,3,4} =  {∅, {∅}, {∅{∅}}, {∅,{∅},{∅,{∅}}}, {∅,{∅},{∅{∅}},{∅,{∅},{∅,{∅}}}} }
+            P5. ∀M ⊆ N: (n_0 ∈ M ∧ succ(M) ⊆ M ) ⇒ M = N. 
 
-    (ℕ, succ) erfüllt die Peano-Axiome mit succ: ℕ → ℕ, n ↦ n ∪ {n}.
+        Die Menge der natürlichen Zahlen (von Neumann) ist ℕ := {∅,{∅},{∅,{∅}},{∅,{∅},{∅,{∅}}},...}
+        Dabei ist jedes Element die Menge der vorherigen Elemente.
 
-    Vollständige Induktion
+        0 :=                 ∅,
+        1 := {0} =          {∅},
+        2 := {0,1} =        {∅, {∅}}
+        3 := {0,1,2} =      {∅, {∅}, {∅,{∅}}}
+        4 := {0,1,2,3} =    {∅, {∅}, {∅{∅}}, {∅,{∅},{∅,{∅}}}}
+        5 := {0,1,2,3,4} =  {∅, {∅}, {∅{∅}}, {∅,{∅},{∅,{∅}}}, {∅,{∅},{∅{∅}},{∅,{∅},{∅,{∅}}}} }
 
-        M := {n ∈ ℕ | E(n)}
+        (ℕ, succ) erfüllt die Peano-Axiome mit succ: ℕ → ℕ, n ↦ n ∪ {n}.
 
-        Induktionsanfang E(0) ⇒ 0 ∈ M.
-        Für n ∈ M gilt E(n):
-        Induktionsschritt: ⇒ E(succ(n)).
-        ⇒ succ(n) ∈ M.
-        Also succ(M) ⊆ M.
-        
-    Varianten des Induktionsprinzips:
+        Vollständige Induktion
 
-        ∀n ∈ ℕ : (∀m ∈ {0, ... , n} : F(m)): E(n) 
+            M := {n ∈ ℕ | E(n)}
 
-# Vorlesung 6 - Einfache Arithmetik
-
-    Addition a + b := |{(a x {0}) ∪ (b x {1})}|
-     (a + b) = +(a,b) 
-     Kardinalität der Vereinigung zweier disjunkter Mengen.
-
-        Bsp.
-            4 + 3 = 7
+            Induktionsanfang E(0) ⇒ 0 ∈ M.
+            Für n ∈ M gilt E(n):
+            Induktionsschritt: ⇒ E(succ(n)).
+            ⇒ succ(n) ∈ M.
+            Also succ(M) ⊆ M.
             
-            4 : {0,1,2,3} ,  3 : {0,1,2} 
+        Varianten des Induktionsprinzips:
 
-            |{(0,0),(1,0),(2,0),(3,0)} ∪ {(0,1),(1,1),(2,1)}|
-            |{(0,0),(1,0),(2,0),(3,0),(0,1),(1,1),(2,1)}|
+            ∀n ∈ ℕ : (∀m ∈ {0, ... , n} : F(m)): E(n) 
 
-     Kardinalität von zwei Vereinigten Mengen
-     Für zwei disjunkte Mengen A, B gilt |A ∪ B| = |A|+|B|
+    # Vorlesung 6  - Einfache Arithmetik
+
+        Addition a + b := |{(a x {0}) ∪ (b x {1})}|
+        (a + b) = +(a,b) 
+        Kardinalität der Vereinigung zweier disjunkter Mengen.
+
+            Bsp.
+                4 + 3 = 7
+                
+                4 : {0,1,2,3} ,  3 : {0,1,2} 
+
+                |{(0,0),(1,0),(2,0),(3,0)} ∪ {(0,1),(1,1),(2,1)}|
+                |{(0,0),(1,0),(2,0),(3,0),(0,1),(1,1),(2,1)}|
+
+        Kardinalität von zwei Vereinigten Mengen
+        Für zwei disjunkte Mengen A, B gilt |A ∪ B| = |A|+|B|
 
 
-     Per Nachfolgerregel Beweis:
-        ∀a,b ∈ ℕ : succ(a)+b = succ(a+b)
+        Per Nachfolgerregel Beweis:
+            ∀a,b ∈ ℕ : succ(a)+b = succ(a+b)
 
-        succ(a)+b = |(succ(a) x {0}) ∪ (b x {1})|
-                  = |((a ∪ {a}) x {0}) ∪ (b x {1})|
-                  = |((a x {0}) ∪ ({a} x {0})) ∪ (b x {1})|
-                  = |((a x {0}) ∪ ({(a,0)})) ∪ (b x {1})|
-                  = succ()
+            succ(a)+b = |(succ(a) x {0}) ∪ (b x {1})|
+                    = |((a ∪ {a}) x {0}) ∪ (b x {1})|
+                    = |((a x {0}) ∪ ({a} x {0})) ∪ (b x {1})|
+                    = |((a x {0}) ∪ ({(a,0)})) ∪ (b x {1})|
+                    = succ()
 
-     Kommutativität gilt:     n + m = m + n
-     Assoziativität gilt: a + (b+c) = a + b + c
+        Kommutativität gilt:     n + m = m + n
+        Assoziativität gilt: a + (b+c) = a + b + c
 
-     ∑ ^N _i = n0 a(i) := a(n0) + a(n1) + ... + a(N)
+        ∑ ^N _i = n0 a(i) := a(n0) + a(n1) + ... + a(N)
 
-    Substraktion R := {(a,b) ∈ ℕ² | a ≥ b },  - := R → ℕ, (b,a) ↦ k :  b = a+k 
-     b-a = -(b,a)
+        Substraktion R := {(a,b) ∈ ℕ² | a ≥ b },  - := R → ℕ, (b,a) ↦ k :  b = a+k 
+        b-a = -(b,a)
 
-     Für endliche Mengen A, B mit A ⊆ B gilt |B \ A| ⟺ |B| - |A|.
+        Für endliche Mengen A, B mit A ⊆ B gilt |B \ A| ⟺ |B| - |A|.
 
-     Für endliche Mengen A, B gilt |A ∪ B| = |A| + |B| - |A ∩ B|.
+        Für endliche Mengen A, B gilt |A ∪ B| = |A| + |B| - |A ∩ B|.
 
-    Multiplikation * := ℕ² → ℕ, (a,b) ↦ |a x b|
+        Multiplikation * := ℕ² → ℕ, (a,b) ↦ |a x b|
 
-     Nachfolgerregel gilt          a(b+1) = ab + a.
-     Kürzungsregel gilt     a ≠ 0:     ab = ac ⇒ b = c.
+        Nachfolgerregel gilt          a(b+1) = ab + a.
+        Kürzungsregel gilt     a ≠ 0:     ab = ac ⇒ b = c.
 
-     Distributivgesetz gilt wegen Nachfolgerregel:     a(b + c) = ab + ac
+        Distributivgesetz gilt wegen Nachfolgerregel:     a(b + c) = ab + ac
 
-     ∏ ^N _i=n0 a(i) := a(n0) * a(n1) * .. * a(N)
+        ∏ ^N _i=n0 a(i) := a(n0) * a(n1) * .. * a(N)
 
-    Division  b|a := (∃q ∈ ℕ : a = b*q),   D:={(a,b) ∈ ℕ² | b ≠ 0 und b|a}     , / := D → ℕ, (a,b) ↦ q
+        Division  b|a := (∃q ∈ ℕ : a = b*q),   D:={(a,b) ∈ ℕ² | b ≠ 0 und b|a}     , / := D → ℕ, (a,b) ↦ q
 
-    Modulo     D:={(a,b) ∈ ℕ², r ∈ ℕ | b ≠ 0 und a=b*q+r}, % := D → ℕ, (a,b) ↦ q,R
-     
-     div: N × (N \ {0}) → N, (a, b) ↦ q,
-     mod: N × (N \ {0}) → N, (a, b) ↦ r
-
-    a / b = q + r            a div b := div(a,b)    a mod b := mod(a,b)
-
-    a ist durch b teilbar b|a wenn (a mod b = 0)
-     
-# Vorlesung 8 - Ganze Zahlen
-
-    Darstellung:   a = [a,0] = [succ(a),succ(0)]              -a = [0,a] = [succ(0),succ(a)]
+        Modulo     D:={(a,b) ∈ ℕ², r ∈ ℕ | b ≠ 0 und a=b*q+r}, % := D → ℕ, (a,b) ↦ q,R
         
-        (repräsentiert im gedanken her dann [q,w] = q-w)
+        div: N × (N \ {0}) → N, (a, b) ↦ q,
+        mod: N × (N \ {0}) → N, (a, b) ↦ r
 
-        Formal:    
-            ℤ := ℕ²/~
+        a / b = q + r            a div b := div(a,b)    a mod b := mod(a,b)
 
-            mit ~ := {}
+        a ist durch b teilbar b|a wenn (a mod b = 0)
+        
+    # Vorlesung 8  - Ganze Zahlen                       ℤ → ℚ, 
 
-        Addition:
-
-            + := ℤ² → ℤ, ([a+,a-],[b+,b-]) ↦ [(a+ + b+, a- + b-)]
-
-                a + b = [(a,0)] + [(b,0)] = [(a+b,0)] = a + b
-
-            bsp.
-                1 + (-5) = [(1,0)] + [(0,5)] = [(1,5)] = [(0,4)]
-
-        Subtraktion:
-
+        Darstellung:   a = [a,0] = [succ(a),succ(0)]              -a = [0,a] = [succ(0),succ(a)]
             
-            b = [b,0]  -b = [0,b]
+            (repräsentiert im gedanken her dann [q,w] = q-w)
 
-            a - b = a + (-b)
+            Formal:    
+                ℤ := ℕ²/~
 
+                mit ~ := {}
+
+            Addition:
+
+                + := ℤ² → ℤ, ([a+,a-],[b+,b-]) ↦ [(a+ + b+, a- + b-)]
+
+                    a + b = [(a,0)] + [(b,0)] = [(a+b,0)] = a + b
+
+                bsp.
+                    1 + (-5) = [(1,0)] + [(0,5)] = [(1,5)] = [(0,4)]
+
+            Subtraktion:
+
+                
+                b = [b,0]  -b = [0,b]
+
+                a - b = a + (-b)
+
+    # Vorlesung 9  - Rationale Zahlen - Reele Zahlen    ℚ → ℝ, q ↦ r mit t(q)
+
+    # Vorlesung 10 - Komplexe Zahlen ℂ := ℝ²            ℝ → ℂ, r ↦ c mit c=(r,0) 
+
+        Re(z) = (x,0) reell    Im(z) = (0,y) imaginär
+
+        Eine Zahl aus den Komplexen zahlen besteht aus den Imaginären und Real Teil
+        zahl = (x,y)
+
+        z = x + yi     mit i= (0,1)
+
+        Erweiterung für Addition
+
+        (x_1,y_1) +  (x_2,y_2) = (x_1 + x_2, y_1 + y_2)
+
+        (x_1,y_1) * (x_2,y_2)  = (x_1,x_2 - y_1,y_2, x_1,y_2 + x_2,y_1)
+
+        somit is i² = (0,1) * (0,1) = (-1,0) = -1
+
+        Körpereigenschaft von ℂ mit (ℂ,+,cdot) 0_ℂ und 1_ℂ (weil obergruppe von ℝ)
+
+
+        Berechnung vereinfacht:
+        
+        (2+3i) + (1-5i) = (2 + 1) + (3 - 5)i = 3 -2i
+        (3-1i) cdot (4+2i) = 3cdot4 
+
+        Komplexes konjugieren:
+        Abstand |z| zu null einer Complexen Zahl
+        Satz des Pythagoras
+        |z| = sqrt( Re(z)² +   Im(z)²)
+
+        kmplmt(z) := Re(z) − Im(z)i
+
+        Zahl ist reel wenn kmplmt(z) = z sagt das z=(x,y) y=0 sein muss
+
+        Fundamentalssatz derAlgebra
+
+            Polynom unterscheidbarkeit durch komplexe zahlen
+
+            algebraisch abgeschlossenheit
 

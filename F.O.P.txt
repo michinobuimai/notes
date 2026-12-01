@@ -28,6 +28,12 @@ Vorlesung 1 | Tag 6 +11
         for([type][variable]=[value];  [requirement can also be a term]  ; [variable][modifier/term] ){}
 
         for (Type variable : array) {}
+            Wichtig ist hierbei das nur die elemente in der array copiert werden.
+            die array selbst wird hier nie modifiziert.
+
+            for(Item item : backpack){
+                
+            }
 
 
             for schleifen werden durch ; seperariert.
@@ -44,6 +50,11 @@ Vorlesung 1 | Tag 6 +11
                 for(int x : a){System.println(x)}
 
                 ⇒ prints 1 2 3 4 5 all in their own line tho
+
+        # continue
+         mit continue wird eine schleifen iteration übersprungen bzw. frühzeitig abgebrochen.
+
+
 
     # if shortwriteform
         bringt zwar nur was für variablen. 

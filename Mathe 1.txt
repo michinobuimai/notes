@@ -429,3 +429,29 @@ Zahlenbereiche
 
             algebraisch abgeschlossenheit
 
+
+
+
+Vektoren und Räume
+
+    # Vorlesung 16 Orthonomalbasen und Affine Räume
+
+     Orthonomalbasen - bestimmen durch Gram-Schmidt-verfahren
+
+        Gegebene Basis B=(b^(1),...,b^(n))
+
+        ∀n ∈ ℕ n ≥ 1
+
+        q^(k):= u^(k) / ||u^(k)|| für u^(k) := b^(k) - ∑^(k-1)_j=1 (b^(k) | q^(j)) q^(j)
+
+        folgt
+         (i) u^(k) ≠ 0    (ii) (q^(1),...,q^(k)) ist orthonormal   (iii) 
+
+        Beweis das u^(k) ≠ 0 gilt. :
+            IA(n=1) u^(1) = b^(1) - ∑^(1-1)_j=1 (b^(1) | q^(j)) q^(j)
+                          = b^(1) - 0
+                          = b^(1)
+                    
+                ||p^(1)|| = || u^(1)
+
+            IV Annahme 

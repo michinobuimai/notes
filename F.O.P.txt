@@ -235,8 +235,17 @@ Vorlesung 1 | Tag 6 +11
             javabytecode etc.
 
 
+# Racket
 
+  # funktionen deklarieren:
+    (define (funktionsname param1 param2 param3)
+    rumpf-ausdruck)
 
-
-
+  # returning values
+    ( define (function value)
+        (if (= values 0)) 1 
+        (*(factorial (- value 1)) value)
+    )
     
+    
+  

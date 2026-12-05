@@ -186,6 +186,27 @@ Vorlesung 1 | Tag 6
 
         SAY you got A B NAND Y via bubblepushing you'd get notA notB Or Y
 
+ 7 Multiplizieren Addieren und BitVektoren (und Arrays), Konkatenation und Replikation
+
+
+
+
+  # BitVektoren bitte NUR auf gleichlange bitvektoren (NICHT ARRAYS!!!)
+
+
+
+
+    Vektor Operationen
+     assign y = a (operant) b;       // y[1] = a[1] (operant) b[1] ... y[n] = a[n] (operant) b[n]
+     assign y = (operant)a;          // y = a[1] (operant) a[2] ... (operant) a[n]
+
+    Konkatenation und Replikation
+
+     assign x = {a[1:0],{3{b[1]}},6'b101};  // x = a[1] a[0] b[1] b[1] b[1] 1 0 1
+
+     assign {y,z} = 1001;                   //y=1 z=001
+
+
 
 # SYSTEM VERILOG
 

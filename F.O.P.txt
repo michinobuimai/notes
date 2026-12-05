@@ -223,6 +223,25 @@ Vorlesung 1 | Tag 6 +11
             Zauber z = new Zauber();
             int wert = z.fuerAlle;
 
+# Rekursion in JAVA
+
+    public static void m(int n){
+        System.out.println(n);
+        if(n>0){m(n-1);}
+        System.out.println(n);
+    }
+
+    mit n=3 kommt dann: 3 2 1 0 0 1 2 3
+    
+    Wieso? schaue Stackpointer!
+        if(n>0){m(n-1);}
+        
+        läuft erstmal komplett durch. Von 3 bis 0
+        wenn dann 0 erreicht wird darf 
+
+        System.out.println(n);
+        Ausgeführt werden
+
 # FORMALES
 
     Wie funktioniert Java?
@@ -233,7 +252,14 @@ Vorlesung 1 | Tag 6 +11
             javabytecode etc.
 
 
+    Stackpointer und Frames
+
+
+
 # Racket
+
+    Werte sind immer Konstanted nie Variablen
+    Werte werden immer kopiert.
 
   # funktionen deklarieren:
     (define (funktionsname param1 param2 param3)
@@ -263,7 +289,23 @@ Vorlesung 1 | Tag 6 +11
 
             (if (symbol=? word ´cat) #t #f ) ;word muss cat sein sonst gelt es nicht
     
-    Bei einer Funktion ist der Typ nicht gesetzt so soll also hinkommentiert werden was für ein Datentyp die Parameter besitzen sollen.
+    Bei einer Funktion ist der Typ nicht gesetzt so soll also hinkommentiert werden was für ein Datentyp die Parameter besitzen sollen. Wir nennen dies Softwaredesign via Vertrag bzw. Contract
+
+           (define (divide x y)( / x y ))
+
     VIA:    ;; Type: number number -> number
-            ;;
-            ;; Returns: the sum of two parameters
+            ;; Precondition: divisor must not equal to 0 
+            ;; Returns: the division of two parameters x divided by y
+
+    #Test und Debugging (LAUFZEITCHECKS)
+
+
+            ( check-expect (divide 15 3) 5 )          erwarteter wert der rauskommensollte
+            ( check-within (divide pi e) 1.15 0.01)   solange das in der Umgebung 1.15 +-0.01 ist.
+            ( check-error  (divide 15 0) "/: division by zero") wenn genau dieser Fehler auftritt, expected error.
+
+    # local bennen mit (local ...)
+        hiermit werden dinge die local festgelegt werden nur innerhalb local aufrufbar.
+        (Funktionen und Werte)
+
+    

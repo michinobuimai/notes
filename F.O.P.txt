@@ -246,9 +246,24 @@ Vorlesung 1 | Tag 6 +11
     )
     
   # if operator
-    (if (= n 0)
-     (/ (pow x n) (factorial n))                                ;if-branch                          
-    (+ (approx-exp x (- n 1)) (/ (pow x n) (factorial n))))     ;else-branch
 
+    #f ;false
+    #t ;true
+
+    (if (check) (if-state) (else-state))
+
+    boolesche operatoren
+    (and b1 b2 b3)
+    (R a b c) ;äquivalent zu ( and (aRb) (bRc) ) mit R ein operator wie: = > ≥ etc.
+
+  # Datentypen abfragen:
+    number? real? rational? integer? natural? symbol? string?
+
+        Symbole (Wie Strings ohne modifizierungen nur check auf identisch ´symbol )
+
+            (if (symbol=? word ´cat) #t #f ) ;word muss cat sein sonst gelt es nicht
     
-  
+    Bei einer Funktion ist der Typ nicht gesetzt so soll also hinkommentiert werden was für ein Datentyp die Parameter besitzen sollen.
+    VIA:    ;; Type: number number -> number
+            ;;
+            ;; Returns: the sum of two parameters

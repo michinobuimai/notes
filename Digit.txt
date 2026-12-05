@@ -186,26 +186,51 @@ Vorlesung 1 | Tag 6
 
         SAY you got A B NAND Y via bubblepushing you'd get notA notB Or Y
 
- 7 Multiplizieren Addieren und BitVektoren (und Arrays), Konkatenation und Replikation
+ 7 Bitshift Addieren und BitVektoren (und Arrays), Konkatenation und Replikation, Fallunterscheidung
+ 
+  # Shiften
+         Logic Right
+        Rotate Right
+    Arithmetic Right             (Division mit 2)
+    Logic Left = Arithmetic Left (Multiplikation)
 
+    Barrel Shift
 
+  #Multiplikation
+     0001_2 <<< 3 = 1000_2  = 1*2^3  = 8
+    11101_2 <<< 2 = 10100_2 = -3*2^2 = -12
+  #Division
+    010000_2 >>> 4 = 000001_2 = 16/2^4   =  1
+    100000_2 >>> 2 = 111000_2 = -32 /2^2 = -8
+ 
+  #Ripple Carry Adder (RCA)
 
+   Halb addierer
+
+   Voll addierer
 
   # BitVektoren bitte NUR auf gleichlange bitvektoren (NICHT ARRAYS!!!)
-
-
-
-
     Vektor Operationen
      assign y = a (operant) b;       // y[1] = a[1] (operant) b[1] ... y[n] = a[n] (operant) b[n]
      assign y = (operant)a;          // y = a[1] (operant) a[2] ... (operant) a[n]
 
     Konkatenation und Replikation
-
      assign x = {a[1:0],{3{b[1]}},6'b101};  // x = a[1] a[0] b[1] b[1] b[1] 1 0 1
-
      assign {y,z} = 1001;                   //y=1 z=001
 
+    Fallunterscheidung (case)       Fallunterscheidung (casez)
+     [name] case ([variable])       [name] casez ([variable])
+      0: S = 2'b00;                 2'b?0: Y=2'b00;
+      1: S = 2'b01;                 2'b?1: Y=2'b01;
+      2: S = 2'b10;                 default: Y=2'b10;
+      default: S = 2'b11;           endcase
+      endcase
+
+ 8 Schneller Addieren
+       
+       
+       
+       
 
 
 # SYSTEM VERILOG
